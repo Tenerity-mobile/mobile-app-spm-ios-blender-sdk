@@ -15,8 +15,8 @@ let package = Package(
     .binaryTarget(
       name: "WLSBlender",
       url:
-        "https://blender.webloyalty.com/swift/3.0.6/WLSBlender.xcframework.zip",
-      checksum: "ced6024d0d9afbd9b2401df4b7d86283eb8dc3b2de9ce0ea276500dac1dc853c"
+        "https://blender.webloyalty.com/swift/3.0.7/WLSBlender.xcframework.zip",
+      checksum: "14a7760d03003fa355290d87a446cd3ed09b18e02a8f613e98a9daa7874991d0"
     ),
   ]
 )
